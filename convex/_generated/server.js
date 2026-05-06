@@ -1,0 +1,1 @@
+export const query = () => {};\nexport const mutation = () => {};\nexport const action = () => {};
